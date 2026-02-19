@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/sachitha-amruth/static/css/main.a305888e.css",
+    "main.js": "/sachitha-amruth/static/js/main.869c3802.js",
+    "static/js/453.123b6107.chunk.js": "/sachitha-amruth/static/js/453.123b6107.chunk.js",
+    "index.html": "/sachitha-amruth/index.html",
+    "main.a305888e.css.map": "/sachitha-amruth/static/css/main.a305888e.css.map",
+    "main.869c3802.js.map": "/sachitha-amruth/static/js/main.869c3802.js.map",
+    "453.123b6107.chunk.js.map": "/sachitha-amruth/static/js/453.123b6107.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.a305888e.css",
+    "static/js/main.869c3802.js"
+  ]
+}
